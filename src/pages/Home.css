@@ -1,0 +1,57 @@
+/* home.css */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+body {
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 500px; /* Ajustez cette valeur pour descendre le contenu */
+}
+
+
+.password-box {
+  width: 100%;
+  max-width: 400px;
+  margin: auto;
+}
+
+.password-display {
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.generate-button {
+  --background: #3880ff;
+  --color: white;
+}
+
+.pulse {
+  animation: pulse-animation 0.5s ease-in-out;
+}
+
+@keyframes pulse-animation {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}

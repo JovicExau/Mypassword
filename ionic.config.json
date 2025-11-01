@@ -1,0 +1,7 @@
+{
+  "name": "Mypassword",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
